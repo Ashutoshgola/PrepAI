@@ -34,8 +34,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-MODEL_LLM = "llama-3.3-70b-versatile"
+MODEL_LLM = "openai/gpt-oss-120b"
 MODEL_EMBED = "all-MiniLM-L6-v2"  # 384-dim, fast, good quality
 
 # ─── Lazy singletons ──────────────────────────────────────────────────────────
@@ -367,7 +366,7 @@ async def clear_resume(user_id: str):
 
 # ─── Combined resume report (ATS score + skill-gap analysis in one call) ─────
 
-def call_groq_json(system_prompt: str, user_prompt: str, max_tokens: int = 1500) -> dict:
+def call_groq_json(system_prompt: str, user_prompt: str, max_tokens: int = 4000) -> dict:
     client = get_groq()
     messages = [
         {"role": "system", "content": system_prompt},
