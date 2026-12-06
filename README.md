@@ -82,5 +82,5 @@ CLIENT_URL=http://localhost:5173
 
 ### Frontend `.env`
 ```
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=http://localhost:5001/api
 ```
