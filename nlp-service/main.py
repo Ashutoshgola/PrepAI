@@ -26,6 +26,13 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
+from dotenv import load_dotenv
+from pathlib import Path
+
+ENV_PATH = Path(__file__).resolve().parent.parent / "backend" / ".env"
+
+load_dotenv(dotenv_path=ENV_PATH)
+
 app = FastAPI(title="PrepAI NLP Service", version="3.0.0")
 
 app.add_middleware(
@@ -210,7 +217,7 @@ def chunk_resume(resume_text: str) -> List[dict]:
 
     return chunks
 
-
+#--------------------------------------------------------------------------------------------#
 # ─── RAG: Embed endpoint ───────────────────────────────────────────────────────
 
 @app.post("/embed", response_model=EmbedResponse)
