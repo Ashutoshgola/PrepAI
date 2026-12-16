@@ -1,8 +1,8 @@
 # PrepAI — AI-Powered Interview & Resume Platform
 
 ## Live Demo
-- **App**: https://prep-ai-eta-steel.vercel.app/
-- **Backend API**: https://prepai-h7wq.onrender.com (Render free tier — first request after idle may take a moment to wake up)
+- **App**: https://prepai-frontend-delta.vercel.app/
+- **Backend API**: https://prepai-backend-stf0.onrender.com/api (Render free tier — first request after idle may take a moment to wake up)
 
 ## Features
 - **Public landing page** (`/welcome`) — visitors can browse all 3 tools and what they do before signing up; picking one prompts sign in / create account
