@@ -11,6 +11,7 @@ const resumeRoutes = require('./routes/resume');
 const careerRoutes = require('./routes/career')
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 5000;
 
 // Security middleware
